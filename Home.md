@@ -16,6 +16,10 @@ Yale Easy SIP Creator user documentation.
 * Multi-representation SIPs (multi manifestation)  
 * Excluding files
 
+## Releases 
+* GUI Binaries
+* CLI Binaries
+* Python
 
 
 
