@@ -9,7 +9,7 @@
 Yale Easy SIP Creator user documentation.
 
 ## Usage:
-* [Command Line Options](Command-Line-Options.md)
+* [[Command Line Options]]
 * GUI
 
 ## Topical Documentation:
