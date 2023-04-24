@@ -9,13 +9,17 @@
 Yale Easy SIP Creator user documentation.
 
 ## Usage:
-Command Line options    
-GUI
+* [[Command Line Options]]
+* GUI
 
 ## Topical Documentation:
-Multi-representation SIPs (multi manifestation)  
-Excluding files
+* Multi-representation SIPs (multi manifestation)  
+* Excluding files
 
+## Releases 
+* GUI Binaries
+* CLI Binaries
+* Python
 
 
 
